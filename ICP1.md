@@ -12,3 +12,4 @@ except NewError as err: # 'as' is used in Python 3.x
      print (err, 'Error Caused')
 
 **ICP 1 and 2 programm and out put.**
+![](https://raw.githubusercontent.com/naveenamadepally13/PythonDeeplearning/master/icp1.PNG)
